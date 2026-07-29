@@ -1,0 +1,262 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good Morning",
+        "Good Evening"
+      ],
+      "responses": [
+        "Hello! Welcome to the Festival Greeting Generator.",
+        "Hi! Tell me the name of a festival and I'll generate a greeting for you."
+      ]
+    },
+
+    {
+      "tag": "diwali",
+      "patterns": [
+        "Diwali",
+        "Happy Diwali",
+        "Wish for Diwali"
+      ],
+      "responses": [
+        "✨ Happy Diwali! May your life be filled with happiness, prosperity and light."
+      ]
+    },
+
+    {
+      "tag": "holi",
+      "patterns": [
+        "Holi",
+        "Happy Holi",
+        "Wish for Holi"
+      ],
+      "responses": [
+        "🌈 Happy Holi! May your life be filled with vibrant colours and happiness."
+      ]
+    },
+
+    {
+      "tag": "eid",
+      "patterns": [
+        "Eid",
+        "Eid Mubarak",
+        "Wish for Eid"
+      ],
+      "responses": [
+        "🌙 Eid Mubarak! May Allah bless you with peace, happiness and good health."
+      ]
+    },
+
+    {
+      "tag": "christmas",
+      "patterns": [
+        "Christmas",
+        "Merry Christmas",
+        "Wish for Christmas"
+      ],
+      "responses": [
+        "🎄 Merry Christmas! Wishing you joy, love and wonderful memories."
+      ]
+    },
+
+    {
+      "tag": "newyear",
+      "patterns": [
+        "New Year",
+        "Happy New Year"
+      ],
+      "responses": [
+        "🎉 Happy New Year! May this year bring success, happiness and good health."
+      ]
+    },
+
+    {
+      "tag": "independence_day",
+      "patterns": [
+        "Independence Day",
+        "15 August",
+        "Happy Independence Day"
+      ],
+      "responses": [
+        "🇮🇳 Happy Independence Day! Let's celebrate the freedom and unity of our nation."
+      ]
+    },
+
+    {
+      "tag": "republic_day",
+      "patterns": [
+        "Republic Day",
+        "26 January"
+      ],
+      "responses": [
+        "🇮🇳 Happy Republic Day! Be proud to be an Indian."
+      ]
+    },
+
+    {
+      "tag": "raksha_bandhan",
+      "patterns": [
+        "Raksha Bandhan",
+        "Rakhi"
+      ],
+      "responses": [
+        "💖 Happy Raksha Bandhan! May the bond between siblings grow stronger every year."
+      ]
+    },
+
+    {
+      "tag": "ganesh_chaturthi",
+      "patterns": [
+        "Ganesh Chaturthi",
+        "Ganpati"
+      ],
+      "responses": [
+        "🐘 Happy Ganesh Chaturthi! May Lord Ganesha bless you with wisdom and prosperity."
+      ]
+    },
+
+    {
+      "tag": "janmashtami",
+      "patterns": [
+        "Janmashtami",
+        "Krishna Janmashtami"
+      ],
+      "responses": [
+        "🦚 Happy Janmashtami! May Lord Krishna fill your life with happiness and love."
+      ]
+    },
+
+    {
+      "tag": "navratri",
+      "patterns": [
+        "Navratri"
+      ],
+      "responses": [
+        "🙏 Happy Navratri! May Goddess Durga bless you with strength and success."
+      ]
+    },
+
+    {
+      "tag": "dussehra",
+      "patterns": [
+        "Dussehra",
+        "Vijayadashami"
+      ],
+      "responses": [
+        "🏹 Happy Dussehra! May good always triumph over evil."
+      ]
+    },
+
+    {
+      "tag": "pongal",
+      "patterns": [
+        "Pongal"
+      ],
+      "responses": [
+        "🌾 Happy Pongal! Wishing you prosperity and a bountiful harvest."
+      ]
+    },
+
+    {
+      "tag": "onam",
+      "patterns": [
+        "Onam"
+      ],
+      "responses": [
+        "🌼 Happy Onam! May your home be filled with joy and prosperity."
+      ]
+    },
+
+    {
+      "tag": "makar_sankranti",
+      "patterns": [
+        "Makar Sankranti",
+        "Sankranti"
+      ],
+      "responses": [
+        "🪁 Happy Makar Sankranti! May your life soar high like a kite."
+      ]
+    },
+
+    {
+      "tag": "lohri",
+      "patterns": [
+        "Lohri"
+      ],
+      "responses": [
+        "🔥 Happy Lohri! Wishing you warmth, happiness and prosperity."
+      ]
+    },
+
+    {
+      "tag": "maha_shivratri",
+      "patterns": [
+        "Mahashivratri",
+        "Maha Shivratri",
+        "Shivratri"
+      ],
+      "responses": [
+        "🕉️ Happy Maha Shivratri! May Lord Shiva bless you with peace and strength."
+      ]
+    },
+
+    {
+      "tag": "guru_nanak_jayanti",
+      "patterns": [
+        "Guru Nanak Jayanti",
+        "Gurpurab"
+      ],
+      "responses": [
+        "🙏 Happy Guru Nanak Jayanti! May Guru Nanak Dev Ji bless you with wisdom and peace."
+      ]
+    },
+
+    {
+      "tag": "easter",
+      "patterns": [
+        "Easter",
+        "Happy Easter"
+      ],
+      "responses": [
+        "🥚 Happy Easter! Wishing you hope, peace and happiness."
+      ]
+    },
+
+    {
+      "tag": "good_friday",
+      "patterns": [
+        "Good Friday"
+      ],
+      "responses": [
+        "✝️ Wishing you a peaceful and blessed Good Friday."
+      ]
+    },
+
+    {
+      "tag": "karwa_chauth",
+      "patterns": [
+        "Karwa Chauth"
+      ],
+      "responses": [
+        "🌕 Happy Karwa Chauth! May your life be filled with love and togetherness."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day.",
+        "Take care! Happy Celebrations!"
+      ]
+    }
+  ]
+}
